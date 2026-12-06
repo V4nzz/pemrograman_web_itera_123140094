@@ -19,7 +19,8 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
 | :---: | :--- | :--- | :--- | :--- |
 | **01** | [`ivannandira_123140094_pertemuan1`](./ivannandira_123140094_pertemuan1/) | **Mini POS (Point of Sale)** | Aplikasi kasir & keranjang belanja interaktif dengan kalkulasi subtotal, diskon kupon, pajak, dan cetak struk. | HTML5, CSS3, Vanilla JS |
 | **02** | [`ivannandira_123140094_pertemuan2`](./ivannandira_123140094_pertemuan2/) | **StudentFlow (Dashboard Mahasiswa)** | Dashboard manajemen akademik mahasiswa (jadwal kuliah, to-do list tugas, tracker IPK, kalkulator nilai, dan pomodoro). | HTML5, CSS3 Modern, Vanilla JS, LocalStorage |
-| **03** | `ivannandira_123140094_pertemuan3` | *(Mendatang)* | - | - |
+| **03** | [`ivannandira_123140094_pertemuan3`](./ivannandira_123140094_pertemuan3/) | **PustakaKu (Manajemen Buku Pribadi)** | Aplikasi manajemen koleksi buku pribadi berbasis React dengan CRUD, filter status, pencarian, halaman statistik, persistensi localStorage, dan unit testing. | React 18, Vite, React Router, PropTypes, Vitest, RTL |
+| **04** | `ivannandira_123140094_pertemuan4` | *(Mendatang)* | - | - |
 
 > *(Daftar di atas akan terus diperbarui seiring berjalannya praktikum setiap pertemuan)*
 
@@ -40,6 +41,7 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
 3. **Buka folder tugas yang diinginkan:**
    - Untuk **Pertemuan 1**: Buka file `ivannandira_123140094_pertemuan1/index.html` di browser Anda atau gunakan ekstensi *Live Server* di VS Code.
    - Untuk **Pertemuan 2**: Buka file `ivannandira_123140094_pertemuan2/index.html` di browser Anda.
+   - Untuk **Pertemuan 3**: Masuk ke direktori `ivannandira_123140094_pertemuan3`, jalankan `npm install`, lalu jalankan `npm run dev` (atau `npm test` untuk menjalankan unit test).
 
 ---
 
@@ -48,6 +50,8 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
 - **Markup & Struktur:** HTML5 Semantic Elements
 - **Styling & Layout:** Vanilla CSS3 (CSS Grid, Flexbox, CSS Variables, Glassmorphism & Responsive Design)
 - **Logika & Interaktivitas:** JavaScript (ES6+), DOM Manipulation, LocalStorage API
+- **Frontend Framework & Tooling:** React 18 (Hooks, Context API, Custom Hooks, PropTypes), React Router, Vite
+- **Testing:** Vitest & React Testing Library
 - **Version Control:** Git & GitHub
 
 ---

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+
+# Production build
+dist
+dist-ssr
+
+# Local & environment files
+*.local
+.env
+.env.*
+
+# Cache & OS files
+.vite
+.DS_Store
+Thumbs.db
+
