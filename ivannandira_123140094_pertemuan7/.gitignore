@@ -1,0 +1,26 @@
+# Virtual Environment & Environment Variables
+venv/
+.venv/
+.env
+
+# Node / Frontend dependencies
+node_modules/
+
+# Database lokal
+*.sqlite
+*.sqlite3
+*.db
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+

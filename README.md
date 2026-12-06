@@ -23,6 +23,7 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
 | **04** | [`ivannandira_123140094_pertemuan4`](./ivannandira_123140094_pertemuan4/) | **Python Dasar (BMI, Nilai Mahasiswa, Modul Matematika)** | Implementasi dasar pemrograman Python: kalkulator BMI interaktif, pengelolaan nilai mahasiswa berbasis list/dictionary, serta modul matematika & konversi suhu sesuai PEP 8. | Python 3, Modular Programming, PEP 8 |
 | **05** | [`ivannandira_123140094_pertemuan5`](./ivannandira_123140094_pertemuan5/) | **Sistem Manajemen Perpustakaan (Python OOP)** | Implementasi sistem perpustakaan berbasis OOP Python dengan Abstract Base Class, Inheritance, Encapsulation (`@property` & private attributes), dan Polymorphism. | Python 3, OOP (ABC, Inheritance, Encapsulation, Polymorphism) |
 | **06** | [`ivannandira_123140094_pertemuan6`](./ivannandira_123140094_pertemuan6/) | **RESTful API Mahasiswa & Matakuliah (Pyramid Framework)** | Aplikasi backend RESTful API menggunakan Pyramid Framework, SQLAlchemy ORM, Alembic Migration, Waitress, dan PostgreSQL dengan pengujian WebTest & cURL. | Python 3, Pyramid, SQLAlchemy, Alembic, PostgreSQL, Waitress, Pytest |
+| **07** | [`ivannandira_123140094_pertemuan7`](./ivannandira_123140094_pertemuan7/) | **BrewBase API (Category & MenuItem — SQLAlchemy, Alembic & Pyramid)** | RESTful API berlapis (Models berelasi, Marshmallow Schemas, Service Layer, CORS, Alembic Migrations, `.env`, dan 8 pengujian Pytest + WebTest). | Python 3, Pyramid, SQLAlchemy, Alembic, Marshmallow, PostgreSQL, Pytest |
 
 > *(Daftar di atas akan terus diperbarui seiring berjalannya praktikum setiap pertemuan)*
 
@@ -47,6 +48,7 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
    - Untuk **Pertemuan 4**: Masuk ke direktori `ivannandira_123140094_pertemuan4`, lalu jalankan masing-masing skrip (`python tugas1_bmi.py`, `python tugas2_nilai_mahasiswa.py`, atau `python main.py`).
    - Untuk **Pertemuan 5**: Masuk ke direktori `ivannandira_123140094_pertemuan5/tugas_perpustakaan`, lalu jalankan `python main.py`.
    - Untuk **Pertemuan 6**: Masuk ke direktori `ivannandira_123140094_pertemuan6`, aktifkan virtual environment, jalankan migrasi `alembic -c development.ini upgrade head`, seeding `python -m pyramid_mahasiswa.scripts.initialize_db development.ini`, dan jalankan `pserve development.ini --reload`.
+   - Untuk **Pertemuan 7**: Masuk ke direktori `ivannandira_123140094_pertemuan7`, salin `.env.example` menjadi `.env`, aktifkan virtual environment, jalankan `alembic -c development.ini upgrade head`, seeding `python -m cafe_api.scripts.initialize_db development.ini`, lalu jalankan `pserve development.ini --reload` atau `pytest -v`.
 
 ---
 
@@ -57,7 +59,7 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
 - **Logika & Interaktivitas:** JavaScript (ES6+), DOM Manipulation, LocalStorage API
 - **Frontend Framework & Tooling:** React 18 (Hooks, Context API, Custom Hooks, PropTypes), React Router, Vite
 - **Backend / Scripting Dasar:** Python 3 (Fungsi, Struktur Data, Modularisasi, PEP 8, Object-Oriented Programming)
-- **Backend Framework & Database:** Pyramid Framework, SQLAlchemy ORM, Alembic Migration, PostgreSQL, Waitress
+- **Backend Framework & Database:** Pyramid Framework, SQLAlchemy ORM, Alembic Migration, Marshmallow, python-dotenv, PostgreSQL, Waitress
 - **Testing:** Vitest, React Testing Library, Pytest, WebTest
 - **Version Control:** Git & GitHub
 
