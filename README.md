@@ -21,7 +21,8 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
 | **02** | [`ivannandira_123140094_pertemuan2`](./ivannandira_123140094_pertemuan2/) | **StudentFlow (Dashboard Mahasiswa)** | Dashboard manajemen akademik mahasiswa (jadwal kuliah, to-do list tugas, tracker IPK, kalkulator nilai, dan pomodoro). | HTML5, CSS3 Modern, Vanilla JS, LocalStorage |
 | **03** | [`ivannandira_123140094_pertemuan3`](./ivannandira_123140094_pertemuan3/) | **PustakaKu (Manajemen Buku Pribadi)** | Aplikasi manajemen koleksi buku pribadi berbasis React dengan CRUD, filter status, pencarian, halaman statistik, persistensi localStorage, dan unit testing. | React 18, Vite, React Router, PropTypes, Vitest, RTL |
 | **04** | [`ivannandira_123140094_pertemuan4`](./ivannandira_123140094_pertemuan4/) | **Python Dasar (BMI, Nilai Mahasiswa, Modul Matematika)** | Implementasi dasar pemrograman Python: kalkulator BMI interaktif, pengelolaan nilai mahasiswa berbasis list/dictionary, serta modul matematika & konversi suhu sesuai PEP 8. | Python 3, Modular Programming, PEP 8 |
-| **05** | `ivannandira_123140094_pertemuan5` | *(Mendatang)* | - | - |
+| **05** | [`ivannandira_123140094_pertemuan5`](./ivannandira_123140094_pertemuan5/) | **Sistem Manajemen Perpustakaan (Python OOP)** | Implementasi sistem perpustakaan berbasis OOP Python dengan Abstract Base Class, Inheritance, Encapsulation (`@property` & private attributes), dan Polymorphism. | Python 3, OOP (ABC, Inheritance, Encapsulation, Polymorphism) |
+| **06** | `ivannandira_123140094_pertemuan6` | *(Mendatang)* | - | - |
 
 > *(Daftar di atas akan terus diperbarui seiring berjalannya praktikum setiap pertemuan)*
 
@@ -44,6 +45,7 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
    - Untuk **Pertemuan 2**: Buka file `ivannandira_123140094_pertemuan2/index.html` di browser Anda.
    - Untuk **Pertemuan 3**: Masuk ke direktori `ivannandira_123140094_pertemuan3`, jalankan `npm install`, lalu jalankan `npm run dev` (atau `npm test` untuk menjalankan unit test).
    - Untuk **Pertemuan 4**: Masuk ke direktori `ivannandira_123140094_pertemuan4`, lalu jalankan masing-masing skrip (`python tugas1_bmi.py`, `python tugas2_nilai_mahasiswa.py`, atau `python main.py`).
+   - Untuk **Pertemuan 5**: Masuk ke direktori `ivannandira_123140094_pertemuan5/tugas_perpustakaan`, lalu jalankan `python main.py`.
 
 ---
 
@@ -53,7 +55,7 @@ Repositori ini berisi kumpulan tugas dan proyek praktikum mata kuliah **Pemrogra
 - **Styling & Layout:** Vanilla CSS3 (CSS Grid, Flexbox, CSS Variables, Glassmorphism & Responsive Design)
 - **Logika & Interaktivitas:** JavaScript (ES6+), DOM Manipulation, LocalStorage API
 - **Frontend Framework & Tooling:** React 18 (Hooks, Context API, Custom Hooks, PropTypes), React Router, Vite
-- **Backend / Scripting Dasar:** Python 3 (Fungsi, Struktur Data, Modularisasi, PEP 8)
+- **Backend / Scripting Dasar:** Python 3 (Fungsi, Struktur Data, Modularisasi, PEP 8, Object-Oriented Programming)
 - **Testing:** Vitest & React Testing Library
 - **Version Control:** Git & GitHub
 
